@@ -76,6 +76,8 @@ Thumbs.db
 # Data files
 *.csv
 *.json
+!.workflow/
+!.workflow/*.json
 *.xlsx
 *.xls
 *.parquet

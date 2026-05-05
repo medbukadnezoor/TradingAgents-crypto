@@ -4,6 +4,29 @@
 
 A powerful cryptocurrency trading analysis framework powered by multiple specialized AI agents working together to provide comprehensive market insights. This is an enhanced version of [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) with **comprehensive cryptocurrency support**, specialized crypto agents, real-time data integration, and a modern responsive web interface.
 
+## CEX Demo Agent Lab Direction
+
+This fork is being prepared as **CEX Demo Agent Lab**: a demo-only reliability harness around TradingAgents-crypto.
+
+The MVP goal is not profitable autonomous trading. It is a safe, inspectable path from analysis to structured `TradeIntent`, deterministic `RiskGate`, OKX Demo spot limit order, reconciliation, and SQLite journal.
+
+Current safety stance:
+
+- No live trading path exists in the MVP plan.
+- `TRADING_ENABLED=false` is the default.
+- The LLM may propose `TradeIntent` only. It must never call an exchange or claim an order was placed.
+- OKX Demo spot is the first venue; Bybit and Binance are later adapters.
+- Limit orders only, spot only, tiny quote sizes only.
+
+Project docs:
+
+- `CONTEXT.md` defines the shared glossary and boundaries.
+- `docs/product/cex-demo-agent-lab.md` captures the product spec.
+- `docs/backlog/mvp.md` lists the MVP implementation issues.
+- `docs/adr/` records accepted architecture decisions.
+- `docs/runbooks/` contains setup, QA, and incident response checklists.
+- `.env.example` contains fail-closed demo defaults.
+
 > 📸 **Check out the [screenshots](#-screenshots)** to see the beautiful light/dark mode interface and real-time dashboard in action!
 
 ## ✨ Features
