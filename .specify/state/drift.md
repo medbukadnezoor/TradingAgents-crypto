@@ -1,6 +1,6 @@
 # Drift Report
 
-Updated: 2026-05-05 14:05 +0700
+Updated: 2026-05-05 14:08 +0700
 
 ## Latest summary
 - Status: pass
@@ -36,7 +36,7 @@ Updated: 2026-05-05 14:05 +0700
 - roots config: /Users/marcelyuwono/CascadeProjects/workflow-manager/.workflow/roots.json
 - roots summary: All 2 configured roots are usable.
 - default root operations: safe
-- git: dirty (15 paths changed)
+- git: clean
 - legacy coexistence: none detected
 
 ## Health overview
